@@ -1,0 +1,11 @@
+# Secrets: keep in .env only (see CLAUDE.md)
+.env
+.env.*
+!.env.example
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
